@@ -1,0 +1,46 @@
+:root {
+  /* Colores */
+  --white: hsl(0, 0%, 100%);
+  --slate-300: hsl(212, 45%, 89%);
+  --slate-500: hsl(216, 15%, 48%);
+  --slate-900: hsl(218, 44%, 22%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Outfit, Calibri;
+  height: 100vh;
+  color: var(--slate-900);
+  background-color: var(--slate-300);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 15px;
+}
+p {
+  color: var(--slate-500);
+}
+main {
+  max-width: 280px;
+  padding: 14px;
+  text-align: center;
+  background-color: var(--white);
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+img {
+  width: 100%;
+  border-radius: 10px;
+}
+main h1 {
+  font-size: 1.5em;
+}
+main p {
+  padding: 0 0 25px 0;
+}
